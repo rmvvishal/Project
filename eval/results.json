@@ -1,0 +1,66 @@
+{
+ "extraction": {
+  "reports": 60,
+  "results": 571,
+  "precision": 1.0,
+  "recall": 1.0,
+  "status_accuracy": 1.0,
+  "date_accuracy": 1.0,
+  "by_layout": {
+   "A": {
+    "reports": 18,
+    "recall": 1.0,
+    "precision": 1.0
+   },
+   "B": {
+    "reports": 22,
+    "recall": 1.0,
+    "precision": 1.0
+   },
+   "C": {
+    "reports": 20,
+    "recall": 1.0,
+    "precision": 1.0
+   }
+  }
+ },
+ "verifier_stress_test": {
+  "changed_value": {
+   "corrupted": 571,
+   "blocked": 571,
+   "rate": 1.0
+  },
+  "decimal_slip": {
+   "corrupted": 571,
+   "blocked": 571,
+   "rate": 1.0
+  },
+  "wrong_line": {
+   "corrupted": 571,
+   "blocked": 571,
+   "rate": 1.0
+  },
+  "invented_test": {
+   "corrupted": 441,
+   "blocked": 441,
+   "rate": 1.0
+  },
+  "wrong_unit": {
+   "corrupted": 438,
+   "blocked": 438,
+   "rate": 1.0
+  },
+  "clean_results_wrongly_blocked": {
+   "clean": 571,
+   "blocked": 0,
+   "rate": 0.0
+  }
+ },
+ "number_guard": {
+  "clean_explanations": 40,
+  "clean_passed": 40,
+  "fabricated_explanations": 200,
+  "fabricated_blocked": 179,
+  "block_rate": 0.895
+ }
+}
